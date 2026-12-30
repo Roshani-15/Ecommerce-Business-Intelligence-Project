@@ -50,6 +50,16 @@ This project uses Excel, MySQL, Power BI, and Python to transform raw e-commerce
 - Develop customer retention strategies to encourage repeat purchases.
 - Investigate product refund patterns to identify improvement opportunities.
 - Optimize website landing pages to improve conversion performance.
+## 📊 Dashboard Previews
+
+### Excel Dashboard
+![Excel Dashboard](Excel_Dashboard.png)
+
+### Power BI – Sales Performance
+![Sales Dashboard](PowerBI_Sales_Dashboard.png)
+
+### Power BI – Customer & Marketing Insights
+![Customer & Marketing Dashboard](PowerBI_Customer_Marketing_Dashboard.png)
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, from data preparation and validation to SQL analysis, Python-based exploration, business intelligence dashboards, and actionable business recommendations.
